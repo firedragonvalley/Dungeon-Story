@@ -128,23 +128,83 @@ story = {
         }
     },
     "failedjump": {
-        "text": "You misjudge the jump and tumble down the chasm. It's a short fall, but you can no longer get up. There is a door on this level",
+        "text": "You misjudge the jump and tumble down the chasm. It's a short fall, but you can no longer get up there. There are two doors on this level",
         "options": {
             "1": {
-                "text": "Go through the door",
+                "text": "Go through the left door",
                 "scene": "pitfall"
+            },
+            "2": {
+                "text": "Go through the right door",
+                "scene": "1ststairs"
             }
         } 
+    },
+    "1ststairs": {
+        "text": "The door leads to some stairs, partially crumbled",
+        "options": {
+            "1": {
+                "text": "Climb up them",
+                "scene": "roomfive"
+            },
+            "2": {
+                "text": "Go back",
+                "scene": "chasmfloor1"
+            }
+        }
+    },
+    "chasmfloor1": {
+      "text": "You went back into the chasm",
+              "options": {
+                  "1": {
+                      "text": "Go through the left door",
+                      "scene": "pitfall"
+                  },
+                  "2": {
+                      "text": "Go through the right door",
+                      "scene": "1ststairs"
+                  }
+              }   
     },
     "room4jump": {
         "text": "Choose a number",
         "options": {
             "1": {
                 "text": "1",
-                "scene": "chasmjump1true"
+                "scene": "chasmjump1partial"
             },
             "2": {
                 "text": "2",
+                "scene": "failedjump"
+            }
+        }
+    },
+    "chasmjump1partial": {
+        "text": "Choose a number",
+        "options": {
+            "1": {
+                "text": "1",
+                "scene": "failedjump"
+            },
+            "2": {
+                "text": "2",
+                "scene": "failed jump"
+            },
+            "3": {
+                "text": "3",
+                "scene": "chasmjump1true"
+            }
+        }
+    },
+    "chasmjump1true": {
+        "text": "You just barely make it across. As you pull your self up, the edges crumble more and the chasm gets larger. You can't go back.",
+        "options": {
+            "1": {
+                "text": "Go through the door",
+                "scene": "roomfive"
+            },
+            "2": {
+                "text": "Foolishly jump back over the chasm",
                 "scene": "failedjump"
             }
         }
@@ -184,5 +244,3 @@ while active:
 # TODO: Move story scenes to file
 # TODO: Enable collecting objects and requiring objects like a key
 # TODO: Add visuals (e.g. Python Arcade)
-
-v
