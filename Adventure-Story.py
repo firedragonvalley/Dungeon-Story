@@ -128,7 +128,6 @@ story = {
         }
     },
     "failedjump": {
-<<<<<<< HEAD
         "text": "You misjudge the jump and tumble down the chasm. It's a short fall, but you can no longer get up there. There are two doors on this level",
         "options": {
             "1": {
@@ -167,22 +166,11 @@ story = {
                   }
               }   
     },
-=======
-        "text": "You misjudge the jump and tumble down the chasm. It's a short fall, but you can no longer get up. There is a door on this level",
-        "options": {
-            "1": {
-                "text": "Go through the door",
-                "scene": "pitfall"
-            }
-        } 
-    },
->>>>>>> main
     "room4jump": {
         "text": "Choose a number",
         "options": {
             "1": {
                 "text": "1",
-<<<<<<< HEAD
                 "scene": "chasmjump1partial"
             },
             "2": {
@@ -216,13 +204,7 @@ story = {
                 "scene": "roomfive"
             },
             "2": {
-                "text": "Foolishly jump over the chasm",
-=======
-                "scene": "chasmjump1true"
-            },
-            "2": {
-                "text": "2",
->>>>>>> main
+                "text": "Foolishly jump back over the chasm",
                 "scene": "failedjump"
             }
         }
@@ -262,5 +244,3 @@ while active:
 # TODO: Move story scenes to file
 # TODO: Enable collecting objects and requiring objects like a key
 # TODO: Add visuals (e.g. Python Arcade)
-
-v
