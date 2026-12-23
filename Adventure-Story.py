@@ -185,3 +185,4 @@ while active:
 # TODO: Enable collecting objects and requiring objects like a key
 # TODO: Add visuals (e.g. Python Arcade)
 
+v
