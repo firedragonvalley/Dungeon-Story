@@ -20,30 +20,39 @@ story = {
     },
 
     "roomtwo": {
-        "text": "You go deeper in the dungeon. Two more doors go deeper.",
+        "text": "You go deeper in the dungeon and instantly get turned around. There are three doors.",
         "options": {
-            "1": {
+             "1": {
                 "text": "Go through door 1",
                 "scene": "emptyroom"
-            },
+             },
             "2": {
                 "text": "Go through door 2",
                 "scene": "roomthree"
             },
             "3": {
-                "text": "Leave through other door",
-                "scene": "end"
+                "text": "Go through door 3",
+                "scene": "start"
             }
         }
     },
 
     "roomthree": {
         "text": "You make a lucky choice, and have ventured deeper",
-        "options": {}
+        "options": {
+            "1": {
+                "text": "Look around",
+                "scene": "thirdroom"
+            }
+        }
     },
 
      "end": {
         "text": "You chose to run from the dungeon.",
+        "options": {}
+    },
+    "pitfall": {
+        "text": "You walk along a long, dimly lit hallway. Suddenly, the floor opens up beneath you, and you tumble down and out the dungeon. Your adventure has ended.",
         "options": {}
     },
     "emptyroom": {
@@ -51,7 +60,101 @@ story = {
         "options": {
             "1": {
                 "text": "Return",
-                
+                "scene": ""
+            }
+        }
+    },
+    "thirdroom": {
+        "text": "The room has four doors. The one that leads out of the dungeon is marked with an 'S' above the door, the one in front is and 'N', the one to your left is 'W', and the one on the right is 'E'.",
+        "options": {
+            "1": {
+                "text": "W",
+                "scene": "pitfall"
+             },
+            "2":{
+                "text": "N",
+                "scene": "northfallenrocks"
+            },
+            "3": {
+                "text": "E",
+                "scene": "firstchasm"
+            } ,
+            "4": {
+                "text": "S",
+                "scene": "roomtwo"
+            }
+        }
+    },
+    "firstchasm": {
+        "text": "You walk into a large room cut in half by an enourmous chasm. There is a door to your left, and another across the chasm.",
+        "options": {
+            "1": {
+                "text": "Go to the left",
+                "scene": "emptyroom"
+        },
+        "2": {
+            "text": "Attempt to jump the chasm",
+            "scene": "chasmjump"
+        },
+        "3": {
+            "text": "Leave the dungeon",
+            "scene": "end"
+        }
+    }
+},
+    "chasmjump": {
+        "text": "You attempt to jump the chasm. Choose a number:",
+        "options": {
+        "1": {
+            "text": "1",
+            "scene": "failedjump"
+        },
+        "2": {
+            "text": "2",
+            "scene": "room4jump"
+                },
+        "3": {
+             "text": "3",
+             "scene": "failedjump"       
+                },
+        "4": {
+             "text": "4",
+             "scene": "failedjump"     
+                },
+        "5": {
+             "text": "5",
+             "scene": "failedjump"     
+                }
+        }
+    },
+    "failedjump": {
+        "text": "You misjudge the jump and tumble down the chasm. It's a short fall, but you can no longer get up. There is a door on this level",
+        "options": {
+            "1": {
+                "text": "Go through the door",
+                "scene": "pitfall"
+            }
+        } 
+    },
+    "room4jump": {
+        "text": "Choose a number",
+        "options": {
+            "1": {
+                "text": "1",
+                "scene": "chasmjump1true"
+            },
+            "2": {
+                "text": "2",
+                "scene": "failedjump"
+            }
+        }
+    },
+    "northfallenrocks": {
+        "text": "You walk into the North passage, but the way is blocked by fallen rocks.",
+        "options": {
+            "1": {
+                "text": "Return",
+                "scene": "thirdroom"
             }
         }
     }
@@ -81,3 +184,4 @@ while active:
 # TODO: Move story scenes to file
 # TODO: Enable collecting objects and requiring objects like a key
 # TODO: Add visuals (e.g. Python Arcade)
+
