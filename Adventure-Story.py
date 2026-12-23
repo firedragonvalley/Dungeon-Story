@@ -81,4 +81,3 @@ while active:
 # TODO: Move story scenes to file
 # TODO: Enable collecting objects and requiring objects like a key
 # TODO: Add visuals (e.g. Python Arcade)
-# TODO: Move to git repository (and setup laptop dev environment)
